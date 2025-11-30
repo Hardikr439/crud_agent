@@ -1,0 +1,26 @@
+# Ignore these files during Railway deployment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+venv/
+ENV/
+env/
+.git/
+.gitignore
+.vscode/
+.idea/
+*.log
+logs/
+.DS_Store
+test_*.py
+*.md
+!README.md

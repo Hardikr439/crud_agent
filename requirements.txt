@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+masumi
+pydantic
+python-multipart
+httpx
+langchain 
+langchain-google-genai 
+google-generativeai
+pymongo
